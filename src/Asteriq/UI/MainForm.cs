@@ -1,3 +1,4 @@
+using System.ComponentModel;
 using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text.Json;
@@ -430,6 +431,7 @@ public partial class MainForm : Form
         private const int WM_NCHITTEST = 0x0084;
         private const int HTTRANSPARENT = -1;
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Func<Point, bool>? IsInResizeBorder { get; set; }
 
         protected override void WndProc(ref Message m)

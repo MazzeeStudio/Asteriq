@@ -42,7 +42,7 @@
     <NoWarn>$(NoWarn);IDE0290</NoWarn>
 
     <!-- NU1701: Package restored using .NETFramework instead of target framework -->
-    <!-- OpenTK packages are legacy but functional in .NET 8 -->
+    <!-- OpenTK packages are legacy but functional in .NET 10 -->
     <NoWarn>$(NoWarn);NU1701</NoWarn>
 
     <!-- Suppress warning about newer analyzers in SDK than in package -->

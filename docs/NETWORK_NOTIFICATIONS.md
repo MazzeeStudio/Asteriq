@@ -19,13 +19,13 @@ Windows Toast Notifications satisfy this requirement:
 
 ## API Options
 
-### Option A — `Windows.UI.Notifications` (WinRT, .NET 8 built-in)
+### Option A — `Windows.UI.Notifications` (WinRT, .NET 10 built-in)
 
-Available without any extra NuGet package on Windows 10/11 when targeting `net8.0-windows`.
+Available without any extra NuGet package on Windows 10/11 when targeting `net10.0-windows`.
 
 ```xml
 <!-- Asteriq.csproj — already set -->
-<TargetFramework>net8.0-windows10.0.17763.0</TargetFramework>
+<TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
 ```
 
 ```csharp

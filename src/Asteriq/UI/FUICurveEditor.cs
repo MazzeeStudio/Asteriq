@@ -1,3 +1,4 @@
+using System.ComponentModel;
 using Asteriq.Models;
 using SkiaSharp;
 using SkiaSharp.Views.Desktop;
@@ -40,6 +41,7 @@ public class FUICurveEditor : UserControl
 
     public event EventHandler<AxisCurve>? CurveChanged;
 
+    [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
     public AxisCurve Curve
     {
         get => _curve;

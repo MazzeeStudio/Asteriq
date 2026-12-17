@@ -44,7 +44,7 @@ A unified Windows application for HOTAS (Hands On Throttle And Stick) device man
 
 | Component | Technology | License | Notes |
 |-----------|------------|---------|-------|
-| UI | .NET 8 WinForms | MIT | Proven from SCVirtStick |
+| UI | .NET 10 WinForms | MIT | Proven from SCVirtStick |
 | Input | SDL2 via SDL2-CS | zlib | Same as JoystickGremlin |
 | Virtual Devices | vJoy | MIT | Existing wrapper usable |
 | Device Hiding | HidHide | BSD | CLI initially, API later |

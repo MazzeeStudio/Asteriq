@@ -20,7 +20,7 @@ Asteriq is a single application that replaces the need for separate tools like v
 ## Requirements
 
 - Windows 10/11 (64-bit)
-- [.NET 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+- [.NET 10 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - [vJoy 2.x](https://github.com/jshafer817/vJoy) — virtual joystick driver
 - [HidHide](https://github.com/nefarius/HidHide) — device hiding driver
 

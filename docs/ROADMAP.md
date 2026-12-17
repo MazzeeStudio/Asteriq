@@ -3,7 +3,7 @@
 ## Phase 1: Input Foundation ✅ COMPLETE
 **Goal**: Reliable physical device reading and diagnostics
 
-- [x] Project setup (.NET 8, WinForms)
+- [x] Project setup (.NET 10, WinForms)
 - [x] SDL2 integration via ppy.SDL2-CS
 - [x] InputService - device enumeration, polling, events
 - [x] Console diagnostics mode (--diag)
